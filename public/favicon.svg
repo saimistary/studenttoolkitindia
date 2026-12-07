@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#1E40AF"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="url(#grad)"/>
+  <!-- Graduation cap -->
+  <path d="M32 13L52 21.5L32 30L12 21.5L32 13Z" fill="#FFFFFF"/>
+  <path d="M47 24V31.5C47 31.5 41 35.5 32 35.5C23 35.5 17 31.5 17 31.5V24" stroke="#DBEAFE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M51 22V33" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="51" cy="34.5" r="2" fill="#93C5FD"/>
+  <!-- Open Book -->
+  <path d="M15 39C15 37.5 16.5 36.5 18 37C22.5 38.2 27.5 39.5 32 42.2C36.5 39.5 41.5 38.2 46 37C47.5 36.5 49 37.5 49 39V49.5C49 50.8 47.8 51.7 46.5 51.3C42 50 36.5 49 32 51.5C27.5 49 22 50 17.5 51.3C16.2 51.7 15 50.8 15 49.5V39Z" fill="#EFF6FF"/>
+  <path d="M32 42.2V51.5" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="grad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+</svg>
