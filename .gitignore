@@ -1,0 +1,25 @@
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment Variables (Never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Logs & Test Artifacts
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+coverage/
+.vitest/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
